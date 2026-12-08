@@ -19,3 +19,4 @@ A clue-guessing game about places to visit in Bangalore.
 ## Before going live
 Use HTTPS, NODE_ENV=production, a secret manager for JWT_SECRET, MongoDB auth + IP allow-list, and serve client and API from the same domain.
 "# Bangalore_game" 
+"# Bangalore_game" 
